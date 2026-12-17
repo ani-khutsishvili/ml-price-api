@@ -1,8 +1,3 @@
-ridge      | 5-fold CV RMSE: 0.7205 (~$72,053)
-hist_gb    | 5-fold CV RMSE: 0.4730 (~$47,299)
-Test RMSE: 0.4654 (~$46,540)
-Test R²:   0.8347
-
 # Housing Price Prediction API (`ml-price-api`)
 
 End-to-end machine learning service that predicts median California block-group housing prices using a `scikit-learn` pipeline served via `FastAPI`, validated with `Pydantic` and `Pytest`, and packaged for deployment with `Docker`.
